@@ -46,7 +46,10 @@ export const facilities = [
     id: 'sports',
     name: 'Sports',
     shortDescription: 'World-class sports infrastructure covering 10 acres for holistic student development.',
-    image: 'https://images.unsplash.com/photo-1461896756985-2346a8bce394?auto=format&fit=crop&q=80&w=800',
+    image: '/images/sports/sports_girls.png',
+    gallery: [
+      '/images/sports/sports_boys.jpg'
+    ],
     content: {
       overview: 'The College is well equipped with outdoor and indoor games facilities for both Boys and Girls. Our college has excellent infrastructure for sports and games with one of the best athletic grounds.',
       outdoor: [
